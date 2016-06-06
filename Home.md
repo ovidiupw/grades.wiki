@@ -33,15 +33,20 @@ If you are an administrator, after authentication, you will be redirected to you
 #### 1. Roles
 
 Roles are a prerequisite for Registrations. Roles are simple components that specify what a user is allowed to do in terms of which application resources he/she is allowed to access. Configuring a new role involves the following steps:
-1. Specify the title of the role (the role title needs to be unique across all other already-configured roles)
-2. Specify the actions which the new role is allowed to take on the application's resources (the actions are composed of a verb and a resource and each one has a special meaning inside the application - more info can be found in the register role form)
+
+1. Specify the title of the role (the role title needs to be unique across all other already-configured roles);
+
+2. Specify the actions which the new role is allowed to take on the application's resources (the actions are composed of a verb and a resource and each one has a special meaning inside the application - more info can be found in the register role form).
 
 #### 2. Registrations
 
 Registrations are the mechanism through which an authenticated user is assigned permissions to use the application. Every account, in order to use the application, needs to have an associated Registration. When registering a new user, you actually create a faculty-associated identity for a new user. Creating a Registration involves the following steps:
+
 1. Specify the faculty identity of the new user (an email address which will be used to confirm that the user who claims to have the specified faculty identity is, indeed, the owner of that faculty identity);
-2. Specify the roles associated with the faculty identity (the roles will give the user with the associated identity permissions in the application)
-3. Specify the faculty statuses associated with the faculty identity (the faculty statuses will be used for the sole purpose of redirecting the user to the web application pages that are suitable for his position: student, professor, developer, etc.)
+
+2. Specify the roles associated with the faculty identity (the roles will give the user with the associated identity permissions in the application);
+
+3. Specify the faculty statuses associated with the faculty identity (the faculty statuses will be used for the sole purpose of redirecting the user to the web application pages that are suitable for his position: student, professor, developer, etc.).
 
 
 
