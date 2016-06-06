@@ -24,11 +24,15 @@ The faculty identity will be an email address. To confirm that you are the owner
 
 If you submitted a valid confirmation code, your account will be confirmed and associated with the supplied faculty identity and the rights associated with it.
 
-### Grades for Administrator
+You can watch the first part of the [following video](https://www.youtube.com/watch?v=D1IwnlWJ0QE&feature=youtu.be) to see a new account registration example.
+
+### Grades for Administrators
 
 If you are an administrator, after authentication, you will be redirected to your Dashboard. Administrators usually have the following rights, which can vary, based on what permissions you were given as an administrator, when your account was configured:
 * add new roles to the application
 * add new registrations to the application
+
+You can watch the second part of the [following video](https://www.youtube.com/watch?v=D1IwnlWJ0QE&feature=youtu.be) to see an example of an administrator workflow.
 
 #### 1. Roles
 
